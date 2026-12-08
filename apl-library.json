@@ -1,0 +1,20 @@
+{
+  "name": "multiping",
+  "package": "multiping",
+  "version": "1.0.0",
+  "title": "مكتبة multiping — مكتبة multiping للغة APL للغة APL",
+  "description": "مكتبة multiping للغة APL. كلمات عربية للغة APL تلف حزمة multiping.",
+  "entry": "multiping_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "multiping"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "multiping"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-multiping"
+}
